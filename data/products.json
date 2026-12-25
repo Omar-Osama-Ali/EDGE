@@ -1,0 +1,1604 @@
+[
+ {
+  "id": "EDGE-001",
+  "slug": "zip-hoodie-jacket",
+  "name": "Zip Hooded Jacket",
+  "name_ar": "جاكيت بزعبوط بسوستة",
+  "brand": "SHEIN",
+  "category": "Jackets",
+  "price": 945,
+  "sizes": [
+   "L",
+   "XL"
+  ],
+  "colors": [
+   "Black",
+   "Grey"
+  ],
+  "status": "reservation",
+  "date": "2026-12-20",
+  "collections": [
+   "winter"
+  ],
+  "description": "Zip-front hooded jacket.",
+  "featured": false,
+  "images": [
+   "zip-hoodie-jacket-1",
+   "zip-hoodie-jacket-2"
+  ],
+  "source_files": [
+   "IMG-20261221-WA0012.jpg",
+   "IMG-20261221-WA0013.jpg"
+  ],
+  "review": []
+ },
+ {
+  "id": "EDGE-002",
+  "slug": "quilted-slippers-42-43",
+  "name": "Quilted House Slippers",
+  "name_ar": "شبشب بيتي مبطن",
+  "brand": "SHEIN",
+  "category": "Shoes",
+  "price": 420,
+  "sizes": [
+   "42-43"
+  ],
+  "colors": [
+   "Black"
+  ],
+  "status": "reservation",
+  "date": "2026-12-20",
+  "collections": [
+   "winter",
+   "essentials"
+  ],
+  "description": "Closed-toe house slippers with a lined interior.",
+  "featured": false,
+  "images": [
+   "quilted-slippers-42-43-1"
+  ],
+  "source_files": [
+   "IMG-20261221-WA0014.jpg"
+  ],
+  "review": [
+   "Color taken from the photo only.",
+   "Product name taken from the photo."
+  ]
+ },
+ {
+  "id": "EDGE-003",
+  "slug": "run-print-sweatshirt",
+  "name": "RUN Print Sweatshirt",
+  "name_ar": "سويت شيرت بطبعة RUN",
+  "brand": "SHEIN",
+  "category": "Sweatshirts",
+  "price": 1375,
+  "sizes": [
+   "L",
+   "XL"
+  ],
+  "colors": [
+   "Grey"
+  ],
+  "status": "reservation",
+  "date": "2026-12-20",
+  "collections": [
+   "winter"
+  ],
+  "description": "Crew-neck sweatshirt with a small RUN print.",
+  "featured": false,
+  "images": [
+   "run-print-sweatshirt-1",
+   "run-print-sweatshirt-2"
+  ],
+  "source_files": [
+   "IMG-20261221-WA0015.jpg",
+   "IMG-20261221-WA0016.jpg"
+  ],
+  "review": []
+ },
+ {
+  "id": "EDGE-004",
+  "slug": "mens-plaid-scarf",
+  "name": "Men's Plaid Scarf",
+  "name_ar": "كوفية رجالي",
+  "brand": "SHEIN",
+  "category": "Scarves",
+  "price": 310,
+  "sizes": [],
+  "colors": [
+   "Grey / Black"
+  ],
+  "status": "reservation",
+  "date": "2026-12-20",
+  "collections": [
+   "winter",
+   "essentials"
+  ],
+  "description": "Plaid fringed scarf.",
+  "featured": false,
+  "images": [
+   "mens-plaid-scarf-1"
+  ],
+  "source_files": [
+   "IMG-20261220-WA0002.jpg"
+  ],
+  "review": [
+   "Color taken from the photo only."
+  ]
+ },
+ {
+  "id": "EDGE-005",
+  "slug": "thermal-socks",
+  "name": "Men's Thermal Socks",
+  "name_ar": "شرابات رجالي دفاية",
+  "brand": "SHEIN",
+  "category": "Socks",
+  "price": 120,
+  "sizes": [],
+  "colors": [
+   "Grey",
+   "Black"
+  ],
+  "status": "reservation",
+  "date": "2026-12-20",
+  "collections": [
+   "winter",
+   "essentials"
+  ],
+  "description": "Thick warm socks, priced per pair.",
+  "featured": false,
+  "images": [
+   "thermal-socks-1"
+  ],
+  "source_files": [
+   "IMG-20261220-WA0005.jpg"
+  ],
+  "review": [
+   "Confirm that 120 EGP is per pair."
+  ]
+ },
+ {
+  "id": "EDGE-006",
+  "slug": "ribbed-slippers-44-45",
+  "name": "Ribbed House Slippers",
+  "name_ar": "شبشب بيتي قطيفة مضلعة",
+  "brand": "SHEIN",
+  "category": "Shoes",
+  "price": 400,
+  "sizes": [
+   "44-45"
+  ],
+  "colors": [
+   "Grey",
+   "Black"
+  ],
+  "status": "reservation",
+  "date": "2026-12-20",
+  "collections": [
+   "winter",
+   "essentials"
+  ],
+  "description": "Ribbed house slippers with a warm lining.",
+  "featured": false,
+  "images": [
+   "ribbed-slippers-44-45-1"
+  ],
+  "source_files": [
+   "IMG-20261221-WA0017.jpg"
+  ],
+  "review": [
+   "Product name taken from the photo."
+  ]
+ },
+ {
+  "id": "EDGE-007",
+  "slug": "sling-chest-bag",
+  "name": "Sling Chest Bag",
+  "name_ar": "شنطة كروس للصدر",
+  "brand": "SHEIN",
+  "category": "Bags",
+  "price": 520,
+  "sizes": [],
+  "colors": [
+   "As pictured"
+  ],
+  "status": "reservation",
+  "date": "2026-12-20",
+  "collections": [
+   "essentials"
+  ],
+  "description": "Compact single-strap bag with zip pockets.",
+  "featured": false,
+  "images": [
+   "sling-chest-bag-1",
+   "sling-chest-bag-2"
+  ],
+  "source_files": [
+   "IMG-20261221-WA0018.jpg",
+   "IMG-20261221-WA0019.jpg"
+  ],
+  "review": [
+   "No name, color or size was posted; confirm images 1 and 2 are the same bag."
+  ]
+ },
+ {
+  "id": "EDGE-008",
+  "slug": "carrken-wallet",
+  "name": "CarrKen Men's Wallet",
+  "name_ar": "محفظة رجالي CarrKen",
+  "brand": "SHEIN",
+  "category": "Accessories",
+  "price": 365,
+  "sizes": [],
+  "colors": [
+   "Black"
+  ],
+  "status": "reservation",
+  "date": "2026-12-20",
+  "collections": [
+   "essentials"
+  ],
+  "description": "Bi-fold wallet.",
+  "featured": false,
+  "images": [
+   "carrken-wallet-1"
+  ],
+  "source_files": [
+   "IMG-20261221-WA0020.jpg"
+  ],
+  "review": [
+   "Only the price was posted."
+  ]
+ },
+ {
+  "id": "EDGE-009",
+  "slug": "bifold-wallet",
+  "name": "Bi-fold Wallet",
+  "name_ar": "محفظة رجالي",
+  "brand": "SHEIN",
+  "category": "Accessories",
+  "price": 300,
+  "sizes": [],
+  "colors": [
+   "Black",
+   "Brown"
+  ],
+  "status": "reservation",
+  "date": "2026-12-20",
+  "collections": [
+   "essentials"
+  ],
+  "description": "Bi-fold wallet with a metal accent, priced per piece.",
+  "featured": false,
+  "images": [
+   "bifold-wallet-1"
+  ],
+  "source_files": [
+   "IMG-20261221-WA0021.jpg"
+  ],
+  "review": [
+   "Colors taken from the photo."
+  ]
+ },
+ {
+  "id": "EDGE-010",
+  "slug": "fringed-scarf",
+  "name": "Fringed Scarf",
+  "name_ar": "اسكارف",
+  "brand": "SHEIN",
+  "category": "Scarves",
+  "price": 300,
+  "sizes": [],
+  "colors": [
+   "Black",
+   "Dark Grey"
+  ],
+  "status": "reservation",
+  "date": "2026-12-20",
+  "collections": [
+   "winter",
+   "essentials"
+  ],
+  "description": "Plain scarf with fringed ends.",
+  "featured": false,
+  "images": [
+   "fringed-scarf-1"
+  ],
+  "source_files": [
+   "IMG-20261221-WA0022.jpg"
+  ],
+  "review": []
+ },
+ {
+  "id": "EDGE-011",
+  "slug": "long-overcoat",
+  "name": "Long Overcoat",
+  "name_ar": "بالطو طويل",
+  "brand": "SHEIN",
+  "category": "Jackets",
+  "price": 2200,
+  "sizes": [
+   "L",
+   "XL"
+  ],
+  "colors": [
+   "Black"
+  ],
+  "status": "reservation",
+  "date": "2026-12-20",
+  "collections": [
+   "winter"
+  ],
+  "description": "Long coat with notch lapels.",
+  "featured": true,
+  "images": [
+   "long-overcoat-1",
+   "long-overcoat-2",
+   "long-overcoat-3"
+  ],
+  "source_files": [
+   "IMG-20261221-WA0023.jpg",
+   "IMG-20261221-WA0024.jpg",
+   "IMG-20261221-WA0025.jpg"
+  ],
+  "review": [
+   "A beige version appears in photo 3 with no price or availability; only black (2200) is offered."
+  ]
+ },
+ {
+  "id": "EDGE-012",
+  "slug": "half-zip-anorak",
+  "name": "Half-Zip Hooded Anorak",
+  "name_ar": "جاكيت أنوراك بنص سوستة",
+  "brand": "SHEIN",
+  "category": "Jackets",
+  "price": 1650,
+  "sizes": [],
+  "colors": [
+   "Black",
+   "Olive",
+   "Khaki"
+  ],
+  "status": "reservation",
+  "date": "2026-12-20",
+  "collections": [
+   "winter"
+  ],
+  "description": "Half-zip hooded anorak with a front flap pocket.",
+  "featured": false,
+  "images": [
+   "half-zip-anorak-1",
+   "half-zip-anorak-2",
+   "half-zip-anorak-3"
+  ],
+  "source_files": [
+   "IMG-20261221-WA0026.jpg",
+   "IMG-20261221-WA0027.jpg",
+   "IMG-20261221-WA0028.jpg"
+  ],
+  "review": [
+   "Sizes not posted.",
+   "Colors taken from the photos."
+  ]
+ },
+ {
+  "id": "EDGE-013",
+  "slug": "waist-bag",
+  "name": "Waist / Crossbody Bag",
+  "name_ar": "شنطة وسط كروس",
+  "brand": "SHEIN",
+  "category": "Bags",
+  "price": 340,
+  "sizes": [],
+  "colors": [
+   "Black"
+  ],
+  "status": "reservation",
+  "date": "2026-12-20",
+  "collections": [
+   "essentials"
+  ],
+  "description": "Zip waist bag, can be worn crossbody.",
+  "featured": false,
+  "images": [
+   "waist-bag-1"
+  ],
+  "source_files": [
+   "IMG-20261221-WA0029.jpg"
+  ],
+  "review": [
+   "Only the price was posted."
+  ]
+ },
+ {
+  "id": "EDGE-014",
+  "slug": "striped-crew-socks",
+  "name": "Striped Crew Socks",
+  "name_ar": "شرابات بخطوط",
+  "brand": "SHEIN",
+  "category": "Socks",
+  "price": 150,
+  "sizes": [],
+  "colors": [
+   "White",
+   "Black"
+  ],
+  "status": "reservation",
+  "date": "2026-12-20",
+  "collections": [
+   "essentials"
+  ],
+  "description": "Crew socks. One pair 150 EGP, two for 200 EGP.",
+  "featured": false,
+  "images": [
+   "striped-crew-socks-1",
+   "striped-crew-socks-2"
+  ],
+  "source_files": [
+   "IMG-20261221-WA0030.jpg",
+   "IMG-20261221-WA0031.jpg"
+  ],
+  "review": [
+   "Confirm the unit (single pair or pack)."
+  ]
+ },
+ {
+  "id": "EDGE-015",
+  "slug": "california-sweatpants",
+  "name": "California Sweatpants",
+  "name_ar": "بنطلون رياضي California",
+  "brand": "SHEIN",
+  "category": "Trousers",
+  "price": 845,
+  "sizes": [],
+  "colors": [
+   "Black",
+   "Grey"
+  ],
+  "status": "reservation",
+  "date": "2026-12-20",
+  "collections": [
+   "winter",
+   "sportswear"
+  ],
+  "description": "Jogger-style sweatpants with a California print.",
+  "featured": false,
+  "images": [
+   "california-sweatpants-1",
+   "california-sweatpants-2"
+  ],
+  "source_files": [
+   "IMG-20261221-WA0032.jpg",
+   "IMG-20261221-WA0033.jpg"
+  ],
+  "review": [
+   "Sizes not posted.",
+   "Colors taken from the photos."
+  ]
+ },
+ {
+  "id": "EDGE-016",
+  "slug": "glow-phone-case",
+  "name": "Glow-in-the-Dark Phone Case",
+  "name_ar": "جراب موبايل بيضوي في الضلمة",
+  "brand": "SHEIN",
+  "category": "Accessories",
+  "price": 350,
+  "sizes": [],
+  "colors": [
+   "Black"
+  ],
+  "status": "reservation",
+  "date": "2026-12-20",
+  "collections": [
+   "essentials"
+  ],
+  "description": "Phone case with stripes that glow in the dark.",
+  "featured": false,
+  "images": [
+   "glow-phone-case-1",
+   "glow-phone-case-2"
+  ],
+  "source_files": [
+   "IMG-20261221-WA0034.jpg",
+   "IMG-20261221-WA0035.jpg"
+  ],
+  "review": [
+   "Compatible phone models not posted."
+  ]
+ },
+ {
+  "id": "EDGE-017",
+  "slug": "baseball-caps",
+  "name": "Baseball Cap",
+  "name_ar": "كاب",
+  "brand": "SHEIN",
+  "category": "Accessories",
+  "price": 320,
+  "sizes": [],
+  "colors": [
+   "California (washed black)",
+   "Washed grey",
+   "Carpe diem (black)"
+  ],
+  "status": "reservation",
+  "date": "2026-12-20",
+  "collections": [
+   "essentials",
+   "summer"
+  ],
+  "description": "Any one of the pictured caps.",
+  "featured": false,
+  "images": [
+   "baseball-caps-1",
+   "baseball-caps-2",
+   "baseball-caps-3"
+  ],
+  "source_files": [
+   "IMG-20261221-WA0036.jpg",
+   "IMG-20261221-WA0037.jpg",
+   "IMG-20261221-WA0038.jpg"
+  ],
+  "review": []
+ },
+ {
+  "id": "EDGE-018",
+  "slug": "airpods-cases",
+  "name": "AirPods Case",
+  "name_ar": "جراب ايربودز",
+  "brand": "SHEIN",
+  "category": "Accessories",
+  "price": 365,
+  "sizes": [],
+  "colors": [
+   "Gamepad",
+   "Don't Touch Me",
+   "Gym duck (white duck)",
+   "Gym duck (lifting)"
+  ],
+  "status": "reservation",
+  "date": "2026-12-20",
+  "collections": [
+   "essentials"
+  ],
+  "description": "Any one of the pictured designs.",
+  "featured": false,
+  "images": [
+   "airpods-cases-1",
+   "airpods-cases-2",
+   "airpods-cases-3",
+   "airpods-cases-4"
+  ],
+  "source_files": [
+   "IMG-20261221-WA0039.jpg",
+   "IMG-20261221-WA0040.jpg",
+   "IMG-20261221-WA0041.jpg",
+   "IMG-20261221-WA0042.jpg"
+  ],
+  "review": [
+   "AirPods models not posted."
+  ]
+ },
+ {
+  "id": "EDGE-019",
+  "slug": "puffer-jacket",
+  "name": "Fleece-Lined Puffer Jacket",
+  "name_ar": "جاكيت بافر",
+  "brand": "SHEIN",
+  "category": "Jackets",
+  "price": 2300,
+  "sizes": [
+   "XL"
+  ],
+  "colors": [
+   "Black",
+   "Grey"
+  ],
+  "status": "reservation",
+  "date": "2026-12-20",
+  "collections": [
+   "winter"
+  ],
+  "description": "Stand-collar padded jacket.",
+  "featured": true,
+  "images": [
+   "puffer-jacket-1",
+   "puffer-jacket-2",
+   "puffer-jacket-3"
+  ],
+  "source_files": [
+   "IMG-20261221-WA0043.jpg",
+   "IMG-20261221-WA0044.jpg",
+   "IMG-20261221-WA0045.jpg"
+  ],
+  "review": [
+   "Colors taken from the photos."
+  ]
+ },
+ {
+  "id": "EDGE-020",
+  "slug": "cable-knit-quarter-zip",
+  "name": "Cable-Knit Quarter Zip",
+  "name_ar": "بلوفر تريكو بسوستة",
+  "brand": "SHEIN",
+  "category": "Knitwear",
+  "price": 1275,
+  "sizes": [
+   "XL"
+  ],
+  "colors": [
+   "Navy"
+  ],
+  "status": "reservation",
+  "date": "2026-12-20",
+  "collections": [
+   "winter"
+  ],
+  "description": "Cable-knit pullover with a quarter zip.",
+  "featured": true,
+  "images": [
+   "cable-knit-quarter-zip-1",
+   "cable-knit-quarter-zip-2"
+  ],
+  "source_files": [
+   "IMG-20261221-WA0011.jpg",
+   "IMG-20261221-WA0010.jpg"
+  ],
+  "review": []
+ },
+ {
+  "id": "EDGE-021",
+  "slug": "quarter-zip-hoodie-set",
+  "name": "Quarter-Zip Hoodie Set",
+  "name_ar": "طقم هودي وبنطلون",
+  "brand": "SHEIN",
+  "category": "Tracksuits",
+  "price": 1790,
+  "sizes": [],
+  "colors": [
+   "Grey",
+   "Black"
+  ],
+  "status": "reservation",
+  "date": "2026-12-20",
+  "collections": [
+   "winter",
+   "sportswear"
+  ],
+  "description": "Matching hoodie and sweatpants.",
+  "featured": true,
+  "images": [
+   "quarter-zip-hoodie-set-1",
+   "quarter-zip-hoodie-set-2"
+  ],
+  "source_files": [
+   "IMG-20261221-WA0009.jpg",
+   "IMG-20261221-WA0008.jpg"
+  ],
+  "review": [
+   "Sizes not posted.",
+   "Confirm 1790 covers both pieces."
+  ]
+ },
+ {
+  "id": "EDGE-022",
+  "slug": "freedom-tshirt-black",
+  "name": "Freedom T-Shirt Black",
+  "name_ar": "تيشرت صيفي Freedom أسود",
+  "brand": "SHEIN",
+  "category": "T-Shirts",
+  "price": 800,
+  "sizes": [
+   "XL"
+  ],
+  "colors": [
+   "Black"
+  ],
+  "status": "reservation",
+  "date": "2026-12-21",
+  "collections": [
+   "summer"
+  ],
+  "description": "Summer T-shirt with a Freedom script print.",
+  "featured": false,
+  "images": [
+   "freedom-tshirt-black-1",
+   "freedom-tshirt-black-2"
+  ],
+  "source_files": [
+   "IMG-20261221-WA0075.jpg",
+   "IMG-20261221-WA0076.jpg"
+  ],
+  "review": []
+ },
+ {
+  "id": "EDGE-023",
+  "slug": "freedom-tshirt-white",
+  "name": "Freedom T-Shirt White",
+  "name_ar": "تيشرت صيفي Freedom أبيض",
+  "brand": "SHEIN",
+  "category": "T-Shirts",
+  "price": 780,
+  "sizes": [
+   "L"
+  ],
+  "colors": [
+   "White"
+  ],
+  "status": "reservation",
+  "date": "2026-12-21",
+  "collections": [
+   "summer"
+  ],
+  "description": "Summer T-shirt with a Freedom script print.",
+  "featured": false,
+  "images": [
+   "freedom-tshirt-white-1",
+   "freedom-tshirt-white-2"
+  ],
+  "source_files": [
+   "IMG-20261221-WA0077.jpg",
+   "IMG-20261221-WA0078.jpg"
+  ],
+  "review": []
+ },
+ {
+  "id": "EDGE-024",
+  "slug": "mountain-tshirt-black",
+  "name": "Relaxed Fit Mountain T-Shirt Black",
+  "name_ar": "تيشرت Relaxed Fit جبال أسود",
+  "brand": "SHEIN",
+  "category": "T-Shirts",
+  "price": 750,
+  "sizes": [
+   "L"
+  ],
+  "colors": [
+   "Black"
+  ],
+  "status": "reservation",
+  "date": "2026-12-21",
+  "collections": [
+   "summer"
+  ],
+  "description": "Relaxed-fit summer T-shirt with a mountain print.",
+  "featured": false,
+  "images": [
+   "mountain-tshirt-black-1",
+   "mountain-tshirt-black-2"
+  ],
+  "source_files": [
+   "IMG-20261221-WA0079.jpg",
+   "IMG-20261221-WA0080.jpg"
+  ],
+  "review": []
+ },
+ {
+  "id": "EDGE-025",
+  "slug": "mountain-tshirt-grey",
+  "name": "Relaxed Fit Mountain T-Shirt Grey",
+  "name_ar": "تيشرت Relaxed Fit جبال رمادي",
+  "brand": "SHEIN",
+  "category": "T-Shirts",
+  "price": 770,
+  "sizes": [
+   "L"
+  ],
+  "colors": [
+   "Grey"
+  ],
+  "status": "reservation",
+  "date": "2026-12-21",
+  "collections": [
+   "summer"
+  ],
+  "description": "Relaxed-fit summer T-shirt with a mountain print.",
+  "featured": false,
+  "images": [
+   "mountain-tshirt-grey-1",
+   "mountain-tshirt-grey-2"
+  ],
+  "source_files": [
+   "IMG-20261221-WA0082.jpg",
+   "IMG-20261221-WA0081.jpg"
+  ],
+  "review": []
+ },
+ {
+  "id": "EDGE-026",
+  "slug": "never-give-up-oversized-tshirt",
+  "name": "Never Give Up Oversized T-Shirt",
+  "name_ar": "تيشرت Oversized Never Give Up",
+  "brand": "SHEIN",
+  "category": "T-Shirts",
+  "price": 1050,
+  "sizes": [
+   "L"
+  ],
+  "colors": [
+   "Black",
+   "Navy"
+  ],
+  "status": "reservation",
+  "date": "2026-12-21",
+  "collections": [
+   "summer"
+  ],
+  "description": "Oversized summer T-shirt.",
+  "featured": false,
+  "images": [
+   "never-give-up-oversized-tshirt-1",
+   "never-give-up-oversized-tshirt-2"
+  ],
+  "source_files": [
+   "IMG-20261221-WA0084.jpg",
+   "IMG-20261221-WA0083.jpg"
+  ],
+  "review": [
+   "A burgundy piece appears in photo 2 but only black and navy were listed."
+  ]
+ },
+ {
+  "id": "EDGE-027",
+  "slug": "argyle-winter-socks",
+  "name": "Winter Argyle Socks",
+  "name_ar": "شرابات شتوية",
+  "brand": "SHEIN",
+  "category": "Socks",
+  "price": 150,
+  "sizes": [],
+  "colors": [
+   "As pictured"
+  ],
+  "status": "reservation",
+  "date": "2026-12-21",
+  "collections": [
+   "winter",
+   "essentials"
+  ],
+  "description": "Winter socks. One piece 150 EGP, two for 200 EGP.",
+  "featured": false,
+  "images": [
+   "argyle-winter-socks-1"
+  ],
+  "source_files": [
+   "IMG-20261221-WA0085.jpg"
+  ],
+  "review": []
+ },
+ {
+  "id": "EDGE-028",
+  "slug": "text-print-tshirts",
+  "name": "Chest Print Summer T-Shirt",
+  "name_ar": "تيشرت صيفي بطبعة صغيرة",
+  "brand": "SHEIN",
+  "category": "T-Shirts",
+  "price": 610,
+  "sizes": [
+   "M",
+   "L"
+  ],
+  "colors": [
+   "White",
+   "Black",
+   "Mint Green"
+  ],
+  "status": "reservation",
+  "date": "2026-12-21",
+  "collections": [
+   "summer"
+  ],
+  "description": "Summer T-shirt with a small chest text print.",
+  "featured": false,
+  "images": [
+   "text-print-tshirts-1",
+   "text-print-tshirts-2"
+  ],
+  "source_files": [
+   "IMG-20261221-WA0086.jpg",
+   "IMG-20261221-WA0087.jpg"
+  ],
+  "review": [
+   "The photo says \"3 PACK\": confirm whether 610 is per shirt or for the set."
+  ]
+ },
+ {
+  "id": "EDGE-029",
+  "slug": "gym-duffel-bag",
+  "name": "Gym Duffel Bag",
+  "name_ar": "شنطة للچيم",
+  "brand": "SHEIN",
+  "category": "Bags",
+  "price": 1200,
+  "sizes": [],
+  "colors": [
+   "Black"
+  ],
+  "status": "reservation",
+  "date": "2026-12-21",
+  "collections": [
+   "essentials",
+   "sportswear"
+  ],
+  "description": "Gym bag with a shoulder strap.",
+  "featured": false,
+  "images": [
+   "gym-duffel-bag-1",
+   "gym-duffel-bag-2"
+  ],
+  "source_files": [
+   "IMG-20261221-WA0089.jpg",
+   "IMG-20261221-WA0088.jpg"
+  ],
+  "review": []
+ },
+ {
+  "id": "EDGE-030",
+  "slug": "sports-tshirt",
+  "name": "Sports T-Shirt",
+  "name_ar": "تيشرت رياضي",
+  "brand": "SHEIN",
+  "category": "T-Shirts",
+  "price": 510,
+  "sizes": [
+   "L"
+  ],
+  "colors": [
+   "Blue",
+   "Black",
+   "Grey",
+   "Navy",
+   "Olive"
+  ],
+  "status": "reservation",
+  "date": "2026-12-21",
+  "collections": [
+   "summer",
+   "sportswear"
+  ],
+  "description": "Lightweight training T-shirt.",
+  "featured": false,
+  "images": [
+   "sports-tshirt-1",
+   "sports-tshirt-2"
+  ],
+  "source_files": [
+   "IMG-20261221-WA0090.jpg",
+   "IMG-20261221-WA0091.jpg"
+  ],
+  "review": []
+ },
+ {
+  "id": "EDGE-031",
+  "slug": "san-francisco-sweatshirt",
+  "name": "San Francisco Sweatshirt",
+  "name_ar": "سويت شيرت San Francisco",
+  "brand": "SHEIN",
+  "category": "Sweatshirts",
+  "price": 1920,
+  "sizes": [
+   "XL"
+  ],
+  "colors": [
+   "Navy"
+  ],
+  "status": "reservation",
+  "date": "2026-12-21",
+  "collections": [
+   "winter"
+  ],
+  "description": "Sweatshirt with tonal San Francisco lettering.",
+  "featured": false,
+  "images": [
+   "san-francisco-sweatshirt-1",
+   "san-francisco-sweatshirt-2"
+  ],
+  "source_files": [
+   "IMG-20261221-WA0092.jpg",
+   "IMG-20261221-WA0093.jpg"
+  ],
+  "review": []
+ },
+ {
+  "id": "EDGE-032",
+  "slug": "striped-frog-button-jacket",
+  "name": "Striped Jacket with Knot Buttons",
+  "name_ar": "جاكيت بخطوط وزراير",
+  "brand": "SHEIN",
+  "category": "Jackets",
+  "price": 1700,
+  "sizes": [
+   "L"
+  ],
+  "colors": [
+   "Black"
+  ],
+  "status": "available",
+  "date": "2026-12-21",
+  "collections": [
+   "winter"
+  ],
+  "description": "Black zip jacket with sleeve stripes and white knot closures. Marked for same-day delivery on 21 Dec 2026.",
+  "featured": true,
+  "images": [
+   "striped-frog-button-jacket-1",
+   "striped-frog-button-jacket-2",
+   "striped-frog-button-jacket-3",
+   "striped-frog-button-jacket-4",
+   "striped-frog-button-jacket-5"
+  ],
+  "source_files": [
+   "IMG-20261221-WA0096.jpg",
+   "IMG-20261221-WA0099.jpg",
+   "IMG-20261221-WA0098.jpg",
+   "IMG-20261221-WA0097.jpg",
+   "IMG-20261221-WA0100.jpg"
+  ],
+  "review": [
+   "Same-day availability was posted on 21 Dec; confirm it still applies."
+  ]
+ },
+ {
+  "id": "EDGE-033",
+  "slug": "adidas-hooded-sweatshirt",
+  "name": "Adidas Hooded Sweatshirt",
+  "name_ar": "سويت شيرت أديداس بزعبوط",
+  "brand": "Adidas",
+  "category": "Hoodies",
+  "price": 2800,
+  "sizes": [],
+  "colors": [
+   "Light Army",
+   "Navy Blue"
+  ],
+  "status": "preorder",
+  "date": "2026-12-24",
+  "collections": [
+   "winter",
+   "sportswear"
+  ],
+  "description": "Hooded Sweatshirt. Seller description: Original 100%.",
+  "featured": false,
+  "images": [
+   "adidas-hooded-sweatshirt-1",
+   "adidas-hooded-sweatshirt-2",
+   "adidas-hooded-sweatshirt-3",
+   "adidas-hooded-sweatshirt-4",
+   "adidas-hooded-sweatshirt-5",
+   "adidas-hooded-sweatshirt-6"
+  ],
+  "source_files": [
+   "IMG-20261224-WA0007.jpg",
+   "IMG-20261224-WA0010.jpg",
+   "IMG-20261224-WA0008.jpg",
+   "IMG-20261224-WA0009.jpg",
+   "IMG-20261224-WA0005.jpg",
+   "IMG-20261224-WA0006.jpg"
+  ],
+  "review": [
+   "Color posted as \"Light arm\", read as Light Army.",
+   "Sizes not posted."
+  ]
+ },
+ {
+  "id": "EDGE-034",
+  "slug": "adidas-jacket",
+  "name": "Adidas Hooded Zip Jacket",
+  "name_ar": "جاكيت أديداس",
+  "brand": "Adidas",
+  "category": "Jackets",
+  "price": 3000,
+  "sizes": [],
+  "colors": [
+   "Black",
+   "Beige"
+  ],
+  "status": "preorder",
+  "date": "2026-12-24",
+  "collections": [
+   "winter",
+   "sportswear"
+  ],
+  "description": "Jacket. Seller description: Original 100%.",
+  "featured": true,
+  "images": [
+   "adidas-jacket-1",
+   "adidas-jacket-2",
+   "adidas-jacket-3",
+   "adidas-jacket-4",
+   "adidas-jacket-5"
+  ],
+  "source_files": [
+   "IMG-20261224-WA0011.jpg",
+   "IMG-20261224-WA0013.jpg",
+   "IMG-20261224-WA0012.jpg",
+   "IMG-20261224-WA0015.jpg",
+   "IMG-20261224-WA0014.jpg"
+  ],
+  "review": [
+   "Sizes not posted."
+  ]
+ },
+ {
+  "id": "EDGE-035",
+  "slug": "adidas-training-tshirt-dark-grey",
+  "name": "Adidas Training T-Shirt",
+  "name_ar": "تيشرت تمرين أديداس",
+  "brand": "Adidas",
+  "category": "T-Shirts",
+  "price": 1150,
+  "sizes": [],
+  "colors": [
+   "Dark Grey"
+  ],
+  "status": "preorder",
+  "date": "2026-12-24",
+  "collections": [
+   "summer",
+   "sportswear"
+  ],
+  "description": "Training T-Shirt. Seller description: Original 100%.",
+  "featured": false,
+  "images": [
+   "adidas-training-tshirt-dark-grey-1",
+   "adidas-training-tshirt-dark-grey-2"
+  ],
+  "source_files": [
+   "IMG-20261224-WA0016.jpg",
+   "IMG-20261224-WA0017.jpg"
+  ],
+  "review": [
+   "Sizes not posted."
+  ]
+ },
+ {
+  "id": "EDGE-036",
+  "slug": "adidas-round-tshirt-white",
+  "name": "Adidas Training Round T-Shirt",
+  "name_ar": "تيشرت أديداس أبيض",
+  "brand": "Adidas",
+  "category": "T-Shirts",
+  "price": 1800,
+  "sizes": [],
+  "colors": [
+   "White"
+  ],
+  "status": "preorder",
+  "date": "2026-12-24",
+  "collections": [
+   "summer",
+   "sportswear"
+  ],
+  "description": "Training round T-shirt. Seller description: Original 100%.",
+  "featured": false,
+  "images": [
+   "adidas-round-tshirt-white-1",
+   "adidas-round-tshirt-white-2"
+  ],
+  "source_files": [
+   "IMG-20261224-WA0018.jpg",
+   "IMG-20261224-WA0019.jpg"
+  ],
+  "review": [
+   "Sizes not posted."
+  ]
+ },
+ {
+  "id": "EDGE-037",
+  "slug": "adidas-casual-tshirt-black",
+  "name": "Adidas Casual Round T-Shirt",
+  "name_ar": "تيشرت كاجوال أديداس",
+  "brand": "Adidas",
+  "category": "T-Shirts",
+  "price": 1300,
+  "sizes": [],
+  "colors": [
+   "Black"
+  ],
+  "status": "preorder",
+  "date": "2026-12-24",
+  "collections": [
+   "summer"
+  ],
+  "description": "Casual round T-shirt. Seller description: Original 100%.",
+  "featured": false,
+  "images": [
+   "adidas-casual-tshirt-black-1",
+   "adidas-casual-tshirt-black-2"
+  ],
+  "source_files": [
+   "IMG-20261224-WA0022.jpg",
+   "IMG-20261224-WA0021.jpg"
+  ],
+  "review": [
+   "Sizes not posted."
+  ]
+ },
+ {
+  "id": "EDGE-038",
+  "slug": "nike-cotton-training-tshirt",
+  "name": "Nike Cotton Training T-Shirt",
+  "name_ar": "تيشرت تمرين نايكي",
+  "brand": "Nike",
+  "category": "T-Shirts",
+  "price": 2700,
+  "sizes": [],
+  "colors": [
+   "Grey"
+  ],
+  "status": "preorder",
+  "date": "2026-12-24",
+  "collections": [
+   "summer",
+   "sportswear"
+  ],
+  "description": "Cotton training T-shirt. Seller description: Original 100%.",
+  "featured": false,
+  "images": [
+   "nike-cotton-training-tshirt-1",
+   "nike-cotton-training-tshirt-2",
+   "nike-cotton-training-tshirt-3"
+  ],
+  "source_files": [
+   "IMG-20261224-WA0057.jpg",
+   "IMG-20261224-WA0058.jpg",
+   "IMG-20261224-WA0059.jpg"
+  ],
+  "review": [
+   "Sizes not posted (tag in photo shows XL).",
+   "Posted as cotton, but the pictured tag says Dri-FIT; check the fabric."
+  ]
+ },
+ {
+  "id": "EDGE-039",
+  "slug": "nike-casual-tshirt-white",
+  "name": "Nike Casual T-Shirt",
+  "name_ar": "تيشرت كاجوال نايكي",
+  "brand": "Nike",
+  "category": "T-Shirts",
+  "price": 2000,
+  "sizes": [],
+  "colors": [
+   "White"
+  ],
+  "status": "preorder",
+  "date": "2026-12-24",
+  "collections": [
+   "summer"
+  ],
+  "description": "Casual T-shirt. Seller description: Original.",
+  "featured": false,
+  "images": [
+   "nike-casual-tshirt-white-1",
+   "nike-casual-tshirt-white-2",
+   "nike-casual-tshirt-white-3"
+  ],
+  "source_files": [
+   "IMG-20261224-WA0055.jpg",
+   "IMG-20261224-WA0056.jpg",
+   "IMG-20261224-WA0054.jpg"
+  ],
+  "review": [
+   "Caption reads \"Original %\" with no number.",
+   "Sizes not posted.",
+   "Photos look like styled/edited promo images; confirm they match the actual item."
+  ]
+ },
+ {
+  "id": "EDGE-040",
+  "slug": "nike-sleeveless-tshirt",
+  "name": "Nike Sleeveless T-Shirt",
+  "name_ar": "تيشرت كت نايكي",
+  "brand": "Nike",
+  "category": "T-Shirts",
+  "price": 1650,
+  "sizes": [],
+  "colors": [
+   "Light Army"
+  ],
+  "status": "preorder",
+  "date": "2026-12-24",
+  "collections": [
+   "summer",
+   "sportswear"
+  ],
+  "description": "Sleeveless T-shirt. Seller description: Original 100%.",
+  "featured": false,
+  "images": [
+   "nike-sleeveless-tshirt-1",
+   "nike-sleeveless-tshirt-2"
+  ],
+  "source_files": [
+   "IMG-20261224-WA0052.jpg",
+   "IMG-20261224-WA0053.jpg"
+  ],
+  "review": [
+   "Color posted as \"Light arm\".",
+   "Sizes not posted.",
+   "Photos look like styled/edited promo images."
+  ]
+ },
+ {
+  "id": "EDGE-041",
+  "slug": "nike-running-shoes",
+  "name": "Nike Running Shoes",
+  "name_ar": "كوتشي جري نايكي",
+  "brand": "Nike",
+  "category": "Shoes",
+  "price": 2500,
+  "sizes": [],
+  "colors": [
+   "White / Grey"
+  ],
+  "status": "preorder",
+  "date": "2026-12-24",
+  "collections": [
+   "sportswear"
+  ],
+  "description": "Running shoes. Seller description: Original 100%.",
+  "featured": true,
+  "images": [
+   "nike-running-shoes-1",
+   "nike-running-shoes-2",
+   "nike-running-shoes-3",
+   "nike-running-shoes-4",
+   "nike-running-shoes-5"
+  ],
+  "source_files": [
+   "IMG-20261224-WA0048.jpg",
+   "IMG-20261224-WA0050.jpg",
+   "IMG-20261224-WA0047.jpg",
+   "IMG-20261224-WA0049.jpg",
+   "IMG-20261224-WA0051.jpg"
+  ],
+  "review": [
+   "Sizes not posted."
+  ]
+ },
+ {
+  "id": "EDGE-042",
+  "slug": "nike-training-tshirt-black",
+  "name": "Nike Training T-Shirt",
+  "name_ar": "تيشرت تمرين نايكي أسود",
+  "brand": "Nike",
+  "category": "T-Shirts",
+  "price": 1350,
+  "sizes": [],
+  "colors": [
+   "Black"
+  ],
+  "status": "preorder",
+  "date": "2026-12-24",
+  "collections": [
+   "summer",
+   "sportswear"
+  ],
+  "description": "Training T-shirt. Seller description: Original 100%.",
+  "featured": false,
+  "images": [
+   "nike-training-tshirt-black-1",
+   "nike-training-tshirt-black-2",
+   "nike-training-tshirt-black-3"
+  ],
+  "source_files": [
+   "IMG-20261224-WA0044.jpg",
+   "IMG-20261224-WA0045.jpg",
+   "IMG-20261224-WA0046.jpg"
+  ],
+  "review": [
+   "Sizes not posted (label in photo shows M)."
+  ]
+ },
+ {
+  "id": "EDGE-043",
+  "slug": "puma-running-shoes",
+  "name": "Puma Running Shoes",
+  "name_ar": "كوتشي جري بوما",
+  "brand": "Puma",
+  "category": "Shoes",
+  "price": 2900,
+  "sizes": [],
+  "colors": [
+   "Black / White",
+   "Full Black"
+  ],
+  "status": "preorder",
+  "date": "2026-12-24",
+  "collections": [
+   "sportswear"
+  ],
+  "description": "Running shoes. Seller description: Original 100%.",
+  "featured": true,
+  "images": [
+   "puma-running-shoes-1",
+   "puma-running-shoes-2",
+   "puma-running-shoes-3",
+   "puma-running-shoes-4",
+   "puma-running-shoes-5",
+   "puma-running-shoes-6",
+   "puma-running-shoes-7",
+   "puma-running-shoes-8"
+  ],
+  "source_files": [
+   "IMG-20261224-WA0038.jpg",
+   "IMG-20261224-WA0040.jpg",
+   "IMG-20261224-WA0037.jpg",
+   "IMG-20261224-WA0042.jpg",
+   "IMG-20261224-WA0039.jpg",
+   "IMG-20261224-WA0036.jpg",
+   "IMG-20261224-WA0043.jpg",
+   "IMG-20261224-WA0041.jpg"
+  ],
+  "review": [
+   "Sizes not posted."
+  ]
+ },
+ {
+  "id": "EDGE-044",
+  "slug": "puma-training-short",
+  "name": "Puma Training Shorts",
+  "name_ar": "شورت تمرين بوما",
+  "brand": "Puma",
+  "category": "Shorts",
+  "price": 1050,
+  "sizes": [],
+  "colors": [
+   "Black"
+  ],
+  "status": "preorder",
+  "date": "2026-12-24",
+  "collections": [
+   "summer",
+   "sportswear"
+  ],
+  "description": "Training shorts. Seller description: Original 100%.",
+  "featured": false,
+  "images": [
+   "puma-training-short-1",
+   "puma-training-short-2"
+  ],
+  "source_files": [
+   "IMG-20261224-WA0034.jpg",
+   "IMG-20261224-WA0035.jpg"
+  ],
+  "review": [
+   "Sizes not posted."
+  ]
+ },
+ {
+  "id": "EDGE-045",
+  "slug": "puma-training-tshirt",
+  "name": "Puma Training T-Shirt",
+  "name_ar": "تيشرت تمرين بوما",
+  "brand": "Puma",
+  "category": "T-Shirts",
+  "price": 1050,
+  "sizes": [],
+  "colors": [
+   "Black",
+   "White"
+  ],
+  "status": "preorder",
+  "date": "2026-12-24",
+  "collections": [
+   "summer",
+   "sportswear"
+  ],
+  "description": "Training T-shirt. Seller description: Original 100%.",
+  "featured": false,
+  "images": [
+   "puma-training-tshirt-1",
+   "puma-training-tshirt-2",
+   "puma-training-tshirt-3",
+   "puma-training-tshirt-4"
+  ],
+  "source_files": [
+   "IMG-20261224-WA0033.jpg",
+   "IMG-20261224-WA0031.jpg",
+   "IMG-20261224-WA0032.jpg",
+   "IMG-20261224-WA0030.jpg"
+  ],
+  "review": [
+   "Sizes not posted."
+  ]
+ },
+ {
+  "id": "EDGE-046",
+  "slug": "puma-tracksuit",
+  "name": "Puma Tracksuit",
+  "name_ar": "ترينج بوما",
+  "brand": "Puma",
+  "category": "Tracksuits",
+  "price": 2800,
+  "sizes": [],
+  "colors": [
+   "Black"
+  ],
+  "status": "preorder",
+  "date": "2026-12-24",
+  "collections": [
+   "winter",
+   "sportswear"
+  ],
+  "description": "Tracksuit. Seller description: Original 100%.",
+  "featured": false,
+  "images": [
+   "puma-tracksuit-1",
+   "puma-tracksuit-2"
+  ],
+  "source_files": [
+   "IMG-20261224-WA0028.jpg",
+   "IMG-20261224-WA0029.jpg"
+  ],
+  "review": [
+   "Sizes not posted."
+  ]
+ },
+ {
+  "id": "EDGE-047",
+  "slug": "puma-jacket",
+  "name": "Puma Hooded Jacket",
+  "name_ar": "جاكيت بوما",
+  "brand": "Puma",
+  "category": "Jackets",
+  "price": 2550,
+  "sizes": [],
+  "colors": [
+   "Black"
+  ],
+  "status": "preorder",
+  "date": "2026-12-24",
+  "collections": [
+   "winter",
+   "sportswear"
+  ],
+  "description": "Jacket. Seller description: Original 100%.",
+  "featured": false,
+  "images": [
+   "puma-jacket-1",
+   "puma-jacket-2"
+  ],
+  "source_files": [
+   "IMG-20261224-WA0026.jpg",
+   "IMG-20261224-WA0027.jpg"
+  ],
+  "review": [
+   "Sizes not posted."
+  ]
+ },
+ {
+  "id": "EDGE-048",
+  "slug": "puma-casual-sneaker",
+  "name": "Puma Casual Sneakers",
+  "name_ar": "سنيكرز بوما",
+  "brand": "Puma",
+  "category": "Shoes",
+  "price": 2200,
+  "sizes": [],
+  "colors": [
+   "White"
+  ],
+  "status": "preorder",
+  "date": "2026-12-24",
+  "collections": [
+   "essentials"
+  ],
+  "description": "Casual sneaker. Seller description: Original 100%.",
+  "featured": false,
+  "images": [
+   "puma-casual-sneaker-1",
+   "puma-casual-sneaker-2",
+   "puma-casual-sneaker-3"
+  ],
+  "source_files": [
+   "IMG-20261224-WA0024.jpg",
+   "IMG-20261224-WA0023.jpg",
+   "IMG-20261224-WA0025.jpg"
+  ],
+  "review": [
+   "Sizes not posted.",
+   "Photos show black and green stripes; only \"White\" was listed."
+  ]
+ }
+]
