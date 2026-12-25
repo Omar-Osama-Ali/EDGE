@@ -3,8 +3,8 @@
 Static store: 48 products, one page and one share preview per product, WhatsApp ordering. No server, database, admin panel or online payment.
 
 ## Publish (GitHub Pages)
-Live at https://omar-osama-ali.github.io/EDGE/ . Every push to `main` rebuilds and deploys through `.github/workflows/deploy.yml`
-(repository Settings → Pages → Source: **GitHub Actions**).
+Live at https://omar-osama-ali.github.io/EDGE/ . Every push to `main` rebuilds the site and publishes it to the `gh-pages` branch through `.github/workflows/deploy.yml`
+(repository Settings → Pages → Source: **Deploy from a branch**, `gh-pages`, `/`). Do not edit `gh-pages` by hand.
 
 For another address, change the `--url` value in the workflow. Asset paths follow it automatically.
 `robots.txt` is only read from a domain root, so on this address submit `sitemap.xml` in Google Search Console.
