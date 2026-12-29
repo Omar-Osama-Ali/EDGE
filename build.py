@@ -79,7 +79,7 @@ def build():
     os.makedirs(f'{D}/assets/js',exist_ok=True)
     open(f'{D}/assets/js/data.js','w',encoding='utf-8').write('window.EDGE='+json.dumps(dict(phone=S['phone'],base=BASE,path=PATH,status=STATUS,products=idx),ensure_ascii=False)+';')
     newest=sorted(P,key=lambda p:p['date'],reverse=True)
-    h=by.get('run-print-sweatshirt') or P[0]
+    h=by.get('mens-plaid-scarf') or P[0]
     ORG={"@context":"https://schema.org","@type":"ClothingStore","name":"EDGE Men's Wear","url":BASE+'/',"logo":BASE+'/assets/brand/favicon-180.png',"telephone":'+'+S['phone'],"areaServed":"EG"}
     feat=[p for p in P if p['featured']][:8]
     newest=[p for p in newest if p not in feat][:4]
