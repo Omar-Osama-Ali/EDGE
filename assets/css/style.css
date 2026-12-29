@@ -31,7 +31,7 @@ header{background:var(--ink);color:var(--ivory);position:sticky;top:0;z-index:10
 .two,.three{display:grid;gap:16px;grid-template-columns:1fr 1fr}.three{grid-template-columns:repeat(3,1fr)}.two>div,.three>div,.policy{border:1px solid var(--line);background:#fff;padding:14px 18px;margin-bottom:12px}@media(max-width:700px){.two,.three{grid-template-columns:1fr}}
 .lead{font-size:1.15rem;max-width:65ch}.note{color:var(--mute);font-size:14px}.text{max-width:960px}
 .crumbs{font-size:13px;color:var(--mute);padding-top:12px}
-.product{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:36px;align-items:start}@media(max-width:800px){.product{grid-template-columns:minmax(0,1fr);gap:16px}}
+.product{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:36px;align-items:start}@media(max-width:800px){.product{gap:20px}}@media(max-width:599px){.product{grid-template-columns:minmax(0,1fr);gap:16px}}
 #main-img{width:100%;aspect-ratio:4/5;object-fit:contain;background:#fff;border:1px solid var(--line)}.thumbs{display:flex;gap:8px;overflow-x:auto;padding:8px 0}.thumbs button{flex:0 0 72px;padding:0;border:2px solid transparent;background:none;cursor:pointer}.thumbs button.on{border-color:var(--gold)}.thumbs img{aspect-ratio:4/5;object-fit:cover}
 .ar{color:var(--mute);margin:0;text-align:left}
 fieldset.opt{border:0;padding:0;margin:14px 0}.opt legend{font-weight:500;margin-bottom:6px}.opt label{display:inline-block;margin:0 6px 6px 0;position:relative}.opt input{position:absolute;opacity:0}.opt span{display:block;border:1px solid var(--line);background:#fff;padding:8px 14px;cursor:pointer}.opt input:checked+span{background:var(--ink);color:var(--ivory);border-color:var(--ink)}.opt input:focus-visible+span{outline:2px solid var(--gold)}
@@ -66,11 +66,13 @@ details{border-bottom:1px solid var(--line)}summary{cursor:pointer;font-weight:5
 @media(max-width:480px){.grid{grid-template-columns:minmax(0,1fr)}.card .ask{padding:10px 0}}
 .ph{background:var(--line)}.more{text-align:center;margin-top:24px}label.dead{opacity:.45}
 #filters label{display:flex;gap:8px;align-items:center;min-height:32px}
-@media(max-width:800px){#ftoggle{position:sticky;top:8px;z-index:5;background:var(--bg)}#filters label{min-height:44px}}
+@media(max-width:800px){#ftoggle{position:sticky;top:calc(var(--hh,108px) + 8px);transition:top .25s;z-index:5;background:var(--bg)}header.away~main #ftoggle{top:8px}#filters label{min-height:44px}}
 /* product page */
 .gallery{min-width:0}.slides{display:flex;gap:8px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}.slide{flex:0 0 100%;padding:0;border:1px solid var(--line);background:#fff;cursor:zoom-in;scroll-snap-align:start}.slide:not(:only-child){flex-basis:88%}.slide img{width:100%;aspect-ratio:4/5;object-fit:contain}
-@media(max-width:800px){.slide img{max-height:52vh}.product h1{font-size:1.8rem}}
+@media(max-width:800px){.product h1{font-size:1.8rem}}
+/* stacked layout: size the gallery from the height so photos are not letterboxed */
+@media(max-width:599px){.gallery{width:100%;max-width:calc(52vh * .91);margin:0 auto}}
 .buybar{position:fixed;left:0;right:0;bottom:0;z-index:12;display:flex;gap:12px;align-items:center;justify-content:space-between;background:var(--ink);color:var(--ivory);padding:10px 16px max(10px,env(safe-area-inset-bottom))}.buybar span{min-width:0}.buybar small{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.buybar .btn{flex:0 0 auto;background:var(--ivory);color:var(--ink);padding:12px 14px}
 .has-bar #top{bottom:90px}
 dialog#zoom{width:100vw;height:100dvh;max-width:100vw;max-height:100dvh;margin:0;padding:0;border:0;background:var(--ink)}#zoom div{width:100%;height:100%;overflow:auto;touch-action:pan-x pan-y pinch-zoom}#zoom img{width:100%;height:100%;object-fit:contain;cursor:zoom-in}#zoom.in img{width:220%;height:auto;max-width:none;cursor:zoom-out}#zclose{position:fixed;right:12px;top:12px;z-index:1;width:44px;height:44px;border:1px solid var(--gold);background:var(--ink);color:var(--ivory);cursor:pointer}
-@media(prefers-reduced-motion:reduce){header{transition:none}.slides{scroll-behavior:auto}}@media(prefers-reduced-motion:no-preference){.slides{scroll-behavior:smooth}}
+@media(prefers-reduced-motion:reduce){header,#filters,#ftoggle{transition:none!important}.slides{scroll-behavior:auto}}@media(prefers-reduced-motion:no-preference){.slides{scroll-behavior:smooth}}
